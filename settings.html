@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>User Profile &amp; Settings</title>
+<link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#00c2b2",
+                        "background-light": "#f0f3f4",
+                        "background-dark": "#171a1c",
+                        "surface-dark": "#24282c",
+                        "surface-darker": "#1e2124",
+                    },
+                    fontFamily: {
+                        "display": ["Spline Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "2xl": "2rem", "full": "9999px"},
+                    boxShadow: {
+                        "glow": "0 0 20px -5px rgba(0, 194, 178, 0.3)",
+                        "glow-card": "0 4px 20px -8px rgba(0, 0, 0, 0.5)",
+                    }
+                },
+            },
+        }
+    </script>
+<style>.no-scrollbar::-webkit-scrollbar {
+    display: none
+    }
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none
+    }
+body {
+    min-height: max(884px, 100dvh)
+    }.bg-grain {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuB8TDaIvdDa7O-pM4lG2u9F3b04sEUugLGrlOC7PSmK0IR1OlkGyCG7kB2uJAjm3vAeJVLxbRaPoChvPcwre8pvao3f3EL2jhy6Q0cSgicaYXY1PoqHwWGuFg4EudZXZaqd5SBilK_VliL-ceMNnRIm5Q3MiXm7C5RpAi9qiLtN8dP3anhs0VEOMnrPDkZ00UrR0XvDzVli95C9-z7LqIdaFy3sdhZ0njO9gu91rH0qxn5s32T8b13eMg-DSLUok0LGyJq87vvT0JA)
+    }</style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display antialiased selection:bg-primary selection:text-white">
+<div class="relative flex h-full min-h-screen w-full flex-col overflow-x-hidden pb-28">
+<div class="fixed top-0 left-0 right-0 h-[500px] bg-gradient-to-b from-primary/5 to-transparent pointer-events-none z-0"></div>
+<div class="fixed top-[-100px] right-[-100px] w-64 h-64 bg-primary/10 rounded-full blur-[100px] pointer-events-none z-0"></div>
+<div class="fixed top-[20%] left-[-50px] w-48 h-48 bg-blue-500/10 rounded-full blur-[80px] pointer-events-none z-0"></div>
+<div class="fixed inset-0 bg-grain pointer-events-none z-0 opacity-40 mix-blend-overlay"></div>
+<div class="relative z-10 flex flex-col gap-6">
+<div class="flex items-center justify-between px-4 pt-6">
+<button class="flex items-center justify-center size-10 rounded-full text-white hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="text-white text-base font-bold tracking-wide">Profile</h1>
+<button class="flex items-center justify-center size-10 rounded-full text-white hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+<div class="flex flex-col items-center px-4 mt-2">
+<div class="relative group cursor-pointer">
+<div class="absolute -inset-1 bg-gradient-to-br from-primary via-blue-500 to-emerald-400 rounded-full blur opacity-40 group-hover:opacity-75 transition duration-500"></div>
+<div class="relative size-28 rounded-full border-4 border-background-dark bg-surface-dark overflow-hidden">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBlHdI1pG7PTsfHzrwsGwB497wa5mkN22Wo66RBRwt7e4GYp75tH9IM3xzZ1lOB6kzchXIkhkfl-XvdaCNIgpyBsgLRcNA0_XdvUUNdmbC-RFxub76liZlQ3J7dH1mKz442qpVszw9jynS5982WzZ5MjQnRy6Xv4adUAQHen8UK95RekNoXdnV_TlDZhyHkN2xkbjdPySY_uo1MOr2QCceaQZJ3z_5snSKKen0IVer6yJamAXdPHQEQP3f1vf9h_0jCxS9S95-BUKU");'></div>
+</div>
+<button class="absolute bottom-0 right-1 size-8 bg-surface-dark border-2 border-background-dark rounded-full flex items-center justify-center text-primary hover:text-white transition-colors shadow-lg">
+<span class="material-symbols-outlined text-[16px] filled">edit</span>
+</button>
+</div>
+<h2 class="text-white text-2xl font-bold mt-4 leading-tight">Alex Chen</h2>
+<div class="flex items-center gap-1.5 mt-1 text-gray-400">
+<span class="material-symbols-outlined text-[16px]">school</span>
+<p class="text-sm font-medium">Bayview International School</p>
+</div>
+<p class="text-gray-500 text-xs mt-2 max-w-[260px] text-center">Grade 11 • Aspiring Software Engineer &amp; Math Enthusiast</p>
+</div>
+<div class="px-4">
+<div class="grid grid-cols-3 gap-3">
+<div class="bg-surface-dark/50 backdrop-blur-md border border-white/5 rounded-2xl p-3 flex flex-col items-center justify-center group hover:bg-surface-dark hover:border-white/10 transition-all">
+<span class="text-xl font-bold text-white group-hover:text-primary transition-colors">12</span>
+<span class="text-[10px] uppercase tracking-wider text-gray-500 font-bold mt-1">Competitions</span>
+</div>
+<div class="bg-surface-dark/50 backdrop-blur-md border border-white/5 rounded-2xl p-3 flex flex-col items-center justify-center group hover:bg-surface-dark hover:border-white/10 transition-all">
+<span class="text-xl font-bold text-white group-hover:text-primary transition-colors">8</span>
+<span class="text-[10px] uppercase tracking-wider text-gray-500 font-bold mt-1">Teammates</span>
+</div>
+<div class="bg-surface-dark/50 backdrop-blur-md border border-white/5 rounded-2xl p-3 flex flex-col items-center justify-center group hover:bg-surface-dark hover:border-white/10 transition-all">
+<div class="flex items-center text-yellow-400 gap-0.5">
+<span class="text-xl font-bold">4.9</span>
+<span class="material-symbols-outlined text-[14px] fill-current">star</span>
+</div>
+<span class="text-[10px] uppercase tracking-wider text-gray-500 font-bold mt-1">Reputation</span>
+</div>
+</div>
+</div>
+<div class="px-4 mt-2">
+<h3 class="text-gray-400 text-xs font-bold uppercase tracking-wider mb-3 ml-1">Focus Areas</h3>
+<div class="flex flex-wrap gap-2">
+<div class="flex items-center gap-2 pl-2 pr-3 py-1.5 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-400 hover:bg-blue-500/20 transition-colors cursor-default">
+<span class="material-symbols-outlined text-[18px]">functions</span>
+<span class="text-xs font-bold">Mathematics</span>
+</div>
+<div class="flex items-center gap-2 pl-2 pr-3 py-1.5 rounded-full bg-purple-500/10 border border-purple-500/20 text-purple-400 hover:bg-purple-500/20 transition-colors cursor-default">
+<span class="material-symbols-outlined text-[18px]">terminal</span>
+<span class="text-xs font-bold">Computer Science</span>
+</div>
+<button class="flex items-center justify-center size-8 rounded-full border border-dashed border-gray-600 text-gray-500 hover:text-white hover:border-gray-400 transition-colors">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col gap-6 px-4 mt-2">
+<div>
+<h3 class="text-gray-400 text-xs font-bold uppercase tracking-wider mb-3 ml-1">Account &amp; Settings</h3>
+<div class="bg-surface-dark rounded-2xl border border-white/5 overflow-hidden">
+<button class="w-full p-4 flex items-center justify-between hover:bg-white/5 transition-colors group border-b border-white/5">
+<div class="flex items-center gap-4">
+<div class="size-8 rounded-lg bg-orange-500/10 flex items-center justify-center text-orange-400">
+<span class="material-symbols-outlined text-[20px]">notifications</span>
+</div>
+<span class="text-white text-sm font-medium">Notifications</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="w-2 h-2 rounded-full bg-primary shadow-[0_0_8px_rgba(0,194,178,0.6)]"></div>
+<span class="material-symbols-outlined text-gray-600 group-hover:text-white transition-colors">chevron_right</span>
+</div>
+</button>
+<button class="w-full p-4 flex items-center justify-between hover:bg-white/5 transition-colors group border-b border-white/5">
+<div class="flex items-center gap-4">
+<div class="size-8 rounded-lg bg-emerald-500/10 flex items-center justify-center text-emerald-400">
+<span class="material-symbols-outlined text-[20px]">security</span>
+</div>
+<span class="text-white text-sm font-medium">Privacy &amp; Security</span>
+</div>
+<span class="material-symbols-outlined text-gray-600 group-hover:text-white transition-colors">chevron_right</span>
+</button>
+<button class="w-full p-4 flex items-center justify-between hover:bg-white/5 transition-colors group">
+<div class="flex items-center gap-4">
+<div class="size-8 rounded-lg bg-blue-500/10 flex items-center justify-center text-blue-400">
+<span class="material-symbols-outlined text-[20px]">link</span>
+</div>
+<span class="text-white text-sm font-medium">Linked Accounts</span>
+</div>
+<span class="material-symbols-outlined text-gray-600 group-hover:text-white transition-colors">chevron_right</span>
+</button>
+</div>
+</div>
+<div>
+<h3 class="text-gray-400 text-xs font-bold uppercase tracking-wider mb-3 ml-1">Support</h3>
+<div class="bg-surface-dark rounded-2xl border border-white/5 overflow-hidden">
+<button class="w-full p-4 flex items-center justify-between hover:bg-white/5 transition-colors group border-b border-white/5">
+<div class="flex items-center gap-4">
+<div class="size-8 rounded-lg bg-gray-700/30 flex items-center justify-center text-gray-400">
+<span class="material-symbols-outlined text-[20px]">help</span>
+</div>
+<span class="text-white text-sm font-medium">Help Center</span>
+</div>
+<span class="material-symbols-outlined text-gray-600 group-hover:text-white transition-colors">chevron_right</span>
+</button>
+<button class="w-full p-4 flex items-center justify-between hover:bg-white/5 transition-colors group">
+<div class="flex items-center gap-4">
+<div class="size-8 rounded-lg bg-gray-700/30 flex items-center justify-center text-gray-400">
+<span class="material-symbols-outlined text-[20px]">bug_report</span>
+</div>
+<span class="text-white text-sm font-medium">Report a Bug</span>
+</div>
+<span class="material-symbols-outlined text-gray-600 group-hover:text-white transition-colors">chevron_right</span>
+</button>
+</div>
+</div>
+<button class="w-full p-4 rounded-2xl border border-red-500/20 bg-red-500/5 text-red-400 text-sm font-bold hover:bg-red-500/10 transition-colors flex items-center justify-center gap-2 mb-8">
+<span class="material-symbols-outlined text-[20px]">logout</span>
+                    Sign Out
+                </button>
+</div>
+</div>
+<div class="fixed bottom-6 left-1/2 -translate-x-1/2 z-30 w-full max-w-[320px]">
+<div class="bg-[#24282c]/90 backdrop-blur-xl border border-white/10 rounded-full h-16 flex items-center justify-evenly shadow-2xl px-2">
+<button class="flex flex-col items-center justify-center w-12 h-12 rounded-full text-gray-400 hover:text-white transition-colors">
+<span class="material-symbols-outlined">home</span>
+</button>
+<button class="flex flex-col items-center justify-center w-12 h-12 rounded-full text-gray-400 hover:text-white transition-colors">
+<span class="material-symbols-outlined">explore</span>
+</button>
+<button class="flex flex-col items-center justify-center w-12 h-12 rounded-full text-gray-400 hover:text-white transition-colors">
+<span class="material-symbols-outlined">chat_bubble</span>
+</button>
+<button class="flex flex-col items-center justify-center w-12 h-12 rounded-full bg-primary/10 text-primary transition-colors relative">
+<span class="material-symbols-outlined filled">person</span>
+<span class="absolute -bottom-1 size-1 bg-primary rounded-full"></span>
+</button>
+</div>
+</div>
+</div>
+
+</body></html>

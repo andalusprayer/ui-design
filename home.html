@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Timify Home Dashboard</title>
+<link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#00c2b2",
+                        "background-light": "#f0f3f4",
+                        "background-dark": "#171a1c",
+                        "surface-dark": "#24282c",
+                    },
+                    fontFamily: {
+                        "display": ["Spline Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                    boxShadow: {
+                        "glow": "0 0 20px -5px rgba(0, 194, 178, 0.3)",
+                        "glow-card": "0 4px 20px -8px rgba(0, 0, 0, 0.5)",
+                    }
+                },
+            },
+        }
+    </script>
+<style>.no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }.no-scrollbar {
+            -ms-overflow-style: none;scrollbar-width: none;}
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display antialiased selection:bg-primary selection:text-white">
+<div class="relative flex h-full min-h-screen w-full flex-col overflow-x-hidden pb-24">
+<div class="flex flex-col gap-4 p-4 pt-6">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="relative">
+<div class="bg-center bg-no-repeat bg-cover rounded-full size-10 border-2 border-surface-dark ring-2 ring-primary/20" data-alt="Portrait of a student smiling" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBlHdI1pG7PTsfHzrwsGwB497wa5mkN22Wo66RBRwt7e4GYp75tH9IM3xzZ1lOB6kzchXIkhkfl-XvdaCNIgpyBsgLRcNA0_XdvUUNdmbC-RFxub76liZlQ3J7dH1mKz442qpVszw9jynS5982WzZ5MjQnRy6Xv4adUAQHen8UK95RekNoXdnV_TlDZhyHkN2xkbjdPySY_uo1MOr2QCceaQZJ3z_5snSKKen0IVer6yJamAXdPHQEQP3f1vf9h_0jCxS9S95-BUKU");'>
+</div>
+<div class="absolute bottom-0 right-0 size-3 bg-primary rounded-full border-2 border-background-dark"></div>
+</div>
+<div>
+<p class="text-xs text-gray-400 font-medium tracking-wider uppercase">Welcome back</p>
+<p class="text-white text-lg font-bold leading-none">Alex Chen</p>
+</div>
+</div>
+<button class="flex items-center justify-center size-10 rounded-full bg-surface-dark text-white border border-white/5 hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-[20px]">notifications</span>
+</button>
+</div>
+<h1 class="text-white text-[32px] font-bold leading-[1.1] tracking-tight mt-2">
+            Your next <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-emerald-400">challenge.</span>
+</h1>
+</div>
+<div class="px-4">
+<div class="relative w-full rounded-2xl overflow-hidden bg-surface-dark border border-white/10 shadow-glow-card group cursor-pointer">
+<div class="absolute inset-0 bg-gradient-to-br from-indigo-600 to-blue-900 opacity-90"></div>
+<div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-30 mix-blend-overlay"></div>
+<div class="absolute -right-10 -top-10 text-white/5 transform rotate-12">
+<span class="material-symbols-outlined text-[180px]">timer</span>
+</div>
+<div class="relative p-5">
+<div class="flex justify-between items-start mb-6">
+<div>
+<div class="inline-flex items-center gap-1.5 px-2 py-1 rounded-md bg-white/10 backdrop-blur-sm border border-white/10 text-[10px] font-bold text-blue-100 uppercase tracking-wide mb-2">
+<span class="size-1.5 rounded-full bg-primary animate-pulse"></span>
+                            Registered Event
+                        </div>
+<h2 class="text-2xl font-bold text-white leading-tight">AMC 12 Finals</h2>
+<p class="text-blue-200 text-sm mt-0.5">Massachusetts Institute of Tech</p>
+</div>
+<button class="size-8 flex items-center justify-center rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors">
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+<div class="flex items-end gap-3">
+<div class="flex flex-col gap-1">
+<div class="w-14 h-16 bg-black/20 backdrop-blur-md rounded-lg border border-white/10 flex items-center justify-center">
+<span class="text-2xl font-bold text-white font-mono">03</span>
+</div>
+<span class="text-[10px] text-center text-blue-200 uppercase font-medium">Days</span>
+</div>
+<span class="text-2xl font-bold text-white/50 mb-7">:</span>
+<div class="flex flex-col gap-1">
+<div class="w-14 h-16 bg-black/20 backdrop-blur-md rounded-lg border border-white/10 flex items-center justify-center">
+<span class="text-2xl font-bold text-white font-mono">14</span>
+</div>
+<span class="text-[10px] text-center text-blue-200 uppercase font-medium">Hrs</span>
+</div>
+<span class="text-2xl font-bold text-white/50 mb-7">:</span>
+<div class="flex flex-col gap-1">
+<div class="w-14 h-16 bg-black/20 backdrop-blur-md rounded-lg border border-white/10 flex items-center justify-center">
+<span class="text-2xl font-bold text-white font-mono">22</span>
+</div>
+<span class="text-[10px] text-center text-blue-200 uppercase font-medium">Mins</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="flex flex-col mt-8">
+<div class="flex items-center justify-between px-4 mb-4">
+<h2 class="text-white text-xl font-bold">Suggested for You</h2>
+<div class="flex items-center gap-1 text-primary/80 text-xs font-bold uppercase tracking-wide">
+                Based on tags
+                <span class="material-symbols-outlined text-[14px]">auto_awesome</span>
+</div>
+</div>
+<div class="flex overflow-x-auto no-scrollbar gap-4 px-4 pb-4 snap-x snap-mandatory">
+<div class="snap-start shrink-0 w-[160px] h-[200px] rounded-2xl relative overflow-hidden group cursor-pointer active:scale-95 transition-transform duration-200">
+<div class="absolute inset-0 bg-gradient-to-br from-emerald-600 to-teal-900 opacity-90"></div>
+<div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/diamond-upholstery.png')] opacity-20 mix-blend-overlay"></div>
+<div class="absolute top-3 right-3">
+<span class="material-symbols-outlined text-emerald-200/20 text-[64px]">psychology</span>
+</div>
+<div class="absolute inset-0 flex flex-col justify-between p-4">
+<div class="bg-emerald-500/30 backdrop-blur-md rounded-lg px-2 py-1 w-fit text-[10px] font-bold text-white border border-white/10">
+                        95% Match
+                    </div>
+<div>
+<p class="text-white font-bold text-lg leading-tight mb-1">USA Brain Bee</p>
+<p class="text-emerald-200 text-xs line-clamp-2">Looking for biology experts for regional qualifiers.</p>
+</div>
+</div>
+</div>
+<div class="snap-start shrink-0 w-[160px] h-[200px] rounded-2xl relative overflow-hidden group cursor-pointer active:scale-95 transition-transform duration-200">
+<div class="absolute inset-0 bg-gradient-to-br from-purple-600 to-pink-900 opacity-90"></div>
+<div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')] opacity-30 mix-blend-overlay"></div>
+<div class="absolute top-3 right-3">
+<span class="material-symbols-outlined text-purple-200/20 text-[64px]">code_blocks</span>
+</div>
+<div class="absolute inset-0 flex flex-col justify-between p-4">
+<div class="bg-purple-500/30 backdrop-blur-md rounded-lg px-2 py-1 w-fit text-[10px] font-bold text-white border border-white/10">
+                        88% Match
+                    </div>
+<div>
+<p class="text-white font-bold text-lg leading-tight mb-1">HooHacks 24</p>
+<p class="text-purple-200 text-xs line-clamp-2">Join a team building a FinTech app this weekend.</p>
+</div>
+</div>
+</div>
+<div class="snap-start shrink-0 w-[160px] h-[200px] rounded-2xl relative overflow-hidden group cursor-pointer active:scale-95 transition-transform duration-200">
+<div class="absolute inset-0 bg-gradient-to-br from-orange-600 to-red-900 opacity-90"></div>
+<div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-20 mix-blend-overlay"></div>
+<div class="absolute top-3 right-3">
+<span class="material-symbols-outlined text-orange-200/20 text-[64px]">campaign</span>
+</div>
+<div class="absolute inset-0 flex flex-col justify-between p-4">
+<div class="bg-orange-500/30 backdrop-blur-md rounded-lg px-2 py-1 w-fit text-[10px] font-bold text-white border border-white/10">
+                        80% Match
+                    </div>
+<div>
+<p class="text-white font-bold text-lg leading-tight mb-1">DECA Prepare</p>
+<p class="text-orange-200 text-xs line-clamp-2">Practice roleplays with international students.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="flex flex-col mt-6 px-4">
+<div class="flex items-center justify-between mb-4">
+<h2 class="text-white text-xl font-bold">Your Tasks</h2>
+<a class="text-gray-400 text-xs font-bold hover:text-white transition-colors" href="#">See All</a>
+</div>
+<div class="flex flex-col gap-3">
+<div class="bg-surface-dark rounded-xl p-3 flex items-center gap-3 border border-white/5 shadow-sm active:scale-[0.99] transition-transform">
+<button class="shrink-0 size-6 rounded-lg border-2 border-primary/40 hover:bg-primary/20 flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined text-transparent hover:text-primary text-[16px]">check</span>
+</button>
+<div class="flex-1 min-w-0">
+<h3 class="text-white text-sm font-bold truncate">Submit Geometry Proofs</h3>
+<p class="text-gray-400 text-xs truncate">Math Team Alpha • Due Today, 5 PM</p>
+</div>
+<div class="shrink-0 size-8 rounded-full bg-blue-500/20 flex items-center justify-center text-blue-400">
+<span class="material-symbols-outlined text-[18px]">functions</span>
+</div>
+</div>
+<div class="bg-surface-dark rounded-xl p-3 flex items-center gap-3 border border-white/5 shadow-sm active:scale-[0.99] transition-transform">
+<button class="shrink-0 size-6 rounded-lg border-2 border-gray-600 hover:border-primary/40 hover:bg-primary/20 flex items-center justify-center transition-colors">
+</button>
+<div class="flex-1 min-w-0">
+<h3 class="text-white text-sm font-bold truncate">Draft Business Plan Intro</h3>
+<p class="text-gray-400 text-xs truncate">DECA Warriors • Due Tomorrow</p>
+</div>
+<div class="shrink-0 size-8 rounded-full bg-emerald-500/20 flex items-center justify-center text-emerald-400">
+<span class="material-symbols-outlined text-[18px]">business_center</span>
+</div>
+</div>
+<div class="bg-surface-dark rounded-xl p-3 flex items-center gap-3 border border-white/5 shadow-sm active:scale-[0.99] transition-transform opacity-75">
+<button class="shrink-0 size-6 rounded-lg border-2 border-primary bg-primary flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined text-background-dark text-[16px] font-bold">check</span>
+</button>
+<div class="flex-1 min-w-0">
+<h3 class="text-gray-400 text-sm font-bold truncate line-through">Register for USACO</h3>
+<p class="text-gray-500 text-xs truncate">Personal Goal • Completed</p>
+</div>
+<div class="shrink-0 size-8 rounded-full bg-purple-500/20 flex items-center justify-center text-purple-400">
+<span class="material-symbols-outlined text-[18px]">terminal</span>
+</div>
+</div>
+</div>
+</div>
+<div class="fixed bottom-24 right-4 z-20">
+<button class="size-14 rounded-full bg-primary text-black shadow-[0_0_20px_rgba(0,194,178,0.4)] flex items-center justify-center hover:scale-105 active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[28px]">add</span>
+</button>
+</div>
+<div class="fixed bottom-6 left-1/2 -translate-x-1/2 z-30 w-full max-w-[320px]">
+<div class="bg-[#24282c]/90 backdrop-blur-xl border border-white/10 rounded-full h-16 flex items-center justify-evenly shadow-2xl px-2">
+<button class="flex flex-col items-center justify-center w-12 h-12 rounded-full bg-primary/10 text-primary transition-colors relative">
+<span class="material-symbols-outlined filled">home</span>
+<span class="absolute -bottom-1 size-1 bg-primary rounded-full"></span>
+</button>
+<button class="flex flex-col items-center justify-center w-12 h-12 rounded-full text-gray-400 hover:text-white transition-colors">
+<span class="material-symbols-outlined">explore</span>
+</button>
+<button class="flex flex-col items-center justify-center w-12 h-12 rounded-full text-gray-400 hover:text-white transition-colors">
+<span class="material-symbols-outlined">chat_bubble</span>
+</button>
+<button class="flex flex-col items-center justify-center w-12 h-12 rounded-full text-gray-400 hover:text-white transition-colors">
+<span class="material-symbols-outlined">person</span>
+</button>
+</div>
+</div>
+</div>
+
+</body></html>
